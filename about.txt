@@ -1,10 +1,5 @@
-# My First GitHub Project
+My name is a GitHub learner.
 
-This is my first project using Git and GitHub.
+This is my first project.
 
-## What I learned
-
-- Creating a repository
-- Tracking files
-- Committing changes
-- Uploading projects to GitHub
+I am learning version control.
